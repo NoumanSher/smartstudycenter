@@ -11,9 +11,11 @@ interface PageProps {
 }
 
 export function generateStaticParams() {
-  return coursesData.map((course) => ({
-    slug: course.slug,
-  }));
+  return coursesData
+    .filter((course) => course.slug !== "specialized-mathematics")
+    .map((course) => ({
+      slug: course.slug,
+    }));
 }
 
 export async function generateMetadata({

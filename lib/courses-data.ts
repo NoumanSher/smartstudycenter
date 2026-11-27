@@ -563,7 +563,26 @@ export const coursesData: CourseDetail[] = [
     ],
   },
   {
+    slug: "specialized-mathematics",
+    title: "Specialized Mathematics Classes",
+    shortTitle: "Maths",
+    category: "Mathematics",
+    level: "O Level to University",
+    rating: 4.9,
+    students: "1200+",
+    duration: "Flexible",
+    price: "Contact Us",
+    cardDescription:
+      "Specialized Mathematics classes for O Level, A Level, Intermediate, Entry Test, University, and Admission Test preparation with expert guidance.",
+    image: "/math.jpeg",
+    heroHeading: "Specialized Mathematics Classes",
+    heroDescription:
+      "Specialized Mathematics classes are designed for students who want to develop strong mathematical concepts, improve problem-solving skills, and achieve better academic results. We offer specialized Mathematics preparation for O Level/IGCSE Mathematics, A Level Mathematics, Intermediate Mathematics, Entry Test preparation, University Mathematics, and University Admission Test Mathematics. Our classes focus on conceptual understanding, step-by-step problem solving, exam techniques, past-paper practice, regular assessments, and individual guidance. The aim is to build confidence in Mathematics and prepare students effectively for their academic and university goals.",
+    tabs: [],
+  },
+  {
     slug: "entry-test",
+
     title: "Entry Test Preparation",
     shortTitle: "Entry Test",
     category: "Test Preparation",

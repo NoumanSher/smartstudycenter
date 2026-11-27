@@ -73,24 +73,37 @@ export default function CoursesPage() {
                       </p>
 
                       {/* Stream Pills Preview */}
-                      <div className="flex items-center gap-1.5 flex-wrap pt-1">
-                        <span className="text-xs font-semibold text-gray-400 flex items-center mr-1">
-                          <Layers className="w-3 h-3 mr-1" /> Streams:
-                        </span>
-                        {course.tabs.slice(0, 3).map((tab) => (
-                          <span
-                            key={tab.id}
-                            className="text-[11px] px-2 py-0.5 bg-gray-100 text-gray-600 rounded-md"
-                          >
-                            {tab.label}
+                      {course.tabs.length > 0 ? (
+                        <div className="flex items-center gap-1.5 flex-wrap pt-1">
+                          <span className="text-xs font-semibold text-gray-400 flex items-center mr-1">
+                            <Layers className="w-3 h-3 mr-1" /> Streams:
                           </span>
-                        ))}
-                        {course.tabs.length > 3 && (
-                          <span className="text-[11px] text-[#C71585] font-medium">
-                            +{course.tabs.length - 3} more
-                          </span>
-                        )}
-                      </div>
+                          {course.tabs.slice(0, 3).map((tab) => (
+                            <span
+                              key={tab.id}
+                              className="text-[11px] px-2 py-0.5 bg-gray-100 text-gray-600 rounded-md"
+                            >
+                              {tab.label}
+                            </span>
+                          ))}
+                          {course.tabs.length > 3 && (
+                            <span className="text-[11px] text-[#C71585] font-medium">
+                              +{course.tabs.length - 3} more
+                            </span>
+                          )}
+                        </div>
+                      ) : (
+                        <div className="flex items-center gap-1.5 flex-wrap pt-1">
+                          {["O Level", "A Level", "Intermediate", "University"].map((lv) => (
+                            <span
+                              key={lv}
+                              className="text-[11px] px-2 py-0.5 bg-[#C71585]/8 text-[#C71585] rounded-md font-medium"
+                            >
+                              {lv}
+                            </span>
+                          ))}
+                        </div>
+                      )}
                     </div>
 
                     <div className="pt-4 border-t border-gray-100 flex items-center justify-between">
